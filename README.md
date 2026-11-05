@@ -24,16 +24,6 @@
  
 ##  Projects
  
-### [MAIP](https://github.com/SDHS-limited/roguelike) — Roguelike FPS
-> *"강해질수록 통제력을 잃는다"*
- 
-Unity 6 기반 1인칭 슈팅 로그라이크. 실험 카드를 선택할수록 강해지지만, 폭주 게이지와 후유증이 쌓여 조작이 점점 무너지는 구조.
-BSP 절차적 맵 생성 · ScriptableObject 실험 시스템 · 폭주/후유증 연동 반동 시스템
- 
-`Unity 6` `C#` `NavMesh` `BSP` `URP`
- 
----
- 
 ### [REVFIELD](https://github.com/SDHS-limited/fps-vam) — Gravity FPS
 Unity 6 기반 FPS. 큐브의 6면 어디에나 붙어 이동하는 커스텀 중력 시스템과 쌍권총 오브젝트 풀링 전투.
 6방향 SphereCast 면 감지 · Slerp 보간 중력 전환 · 블랙홀 수류탄
