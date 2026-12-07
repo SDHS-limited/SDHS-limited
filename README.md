@@ -67,5 +67,3 @@ Unity로 제작한 1인칭 시점의 마인크래프트 모작.
  
 [![Gmail](https://img.shields.io/badge/wooozem@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wooozem@gmail.com)
 [![Instagram](https://img.shields.io/badge/@sdh_limited-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/sdh_limited)
-+82 010-3771-2261
-
